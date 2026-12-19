@@ -74,19 +74,6 @@ The values are:
 
 Vite embeds variables prefixed with `VITE_` into browser-delivered code. Treat them as public client configuration, not as server-side secrets. Never put private service-account credentials in a `VITE_*` variable.
 
-## Deploying to Vercel
-
-1. Import `Gowri369271/lenskart-rebuild` into a Vercel project.
-2. Use the repository root as the project root.
-3. Configure the project with:
-   - **Framework preset:** Vite
-   - **Build command:** `npm run build`
-   - **Output directory:** `dist`
-   - **Install command:** `npm install`
-4. Add the Firebase variables only if you are developing the Firebase integration described above; they are not required to deploy the current demo.
-5. Deploy. Vercel can create preview deployments for branches and production deployments from the configured production branch.
-
-The app uses `BrowserRouter`. If direct navigation or refresh on a nested route returns a 404 in your hosting setup, configure an SPA fallback that serves `index.html` for app routes.
 
 ## Architecture
 
