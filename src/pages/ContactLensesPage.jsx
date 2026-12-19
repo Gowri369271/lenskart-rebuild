@@ -12,11 +12,11 @@ export default function ContactLensesPage() {
       <div className="border-b border-[#E5E5E5] bg-[#FBF9F7] py-12">
         <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
           <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#666666]">
-            Demo Catalog
+            Aqualens Collection
           </p>
           <h1 className="mt-2 font-editorial text-4xl sm:text-5xl text-[#111111]">Contact Lenses</h1>
           <p className="mt-3 max-w-xl text-[14.5px] text-[#666666]">
-            Daily and monthly hydrogel packs, colour edits, and isotonic lens-care essentials. Prices shown are illustrative demo figures.
+            Daily and monthly hydrogel packs, colour edits, and isotonic lens-care essentials.
           </p>
         </div>
       </div>
@@ -55,7 +55,7 @@ export default function ContactLensesPage() {
                         product: {
                           id: item.id,
                           name: item.name,
-                          brand: 'Aqualens Demo',
+                          brand: 'Aqualens',
                           category: 'contact-lenses',
                           price: item.price,
                           originalPrice: item.originalPrice,

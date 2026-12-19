@@ -20,7 +20,7 @@ export default function ProfilePage() {
         <div className="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-10 py-8 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-[#666666]">
-              Member Space (Demo)
+              Member Space
             </p>
             <h1 className="mt-1 font-editorial text-3xl sm:text-4xl text-[#111111]">
               {user ? `Hello, ${user.firstName}` : 'Your Account'}
@@ -51,7 +51,7 @@ export default function ProfilePage() {
         <div className="mb-6 flex items-start gap-2 bg-[#EEF4FF] border border-blue-100 px-4 py-3 text-[12px] text-[#1E3A5F]">
           <Info className="w-4 h-4 shrink-0 mt-0.5" />
           <span>
-            Hackathon demo authentication: profile details and order history are stored only in your browser&apos;s <code className="font-mono">localStorage</code>.
+            Profile details and order history are stored locally in your browser&apos;s <code className="font-mono">localStorage</code>.
           </span>
         </div>
 
@@ -90,7 +90,7 @@ export default function ProfilePage() {
                       <p className="mt-1 font-medium">{wishlist.length} frames</p>
                     </div>
                     <div className="border-b border-[#F0F0F0] pb-3">
-                      <p className="text-[11px] uppercase tracking-wider text-[#757575]">Demo Member Since</p>
+                      <p className="text-[11px] uppercase tracking-wider text-[#757575]">Member Since</p>
                       <p className="mt-1 font-medium">{user.joinedAt || '2026'}</p>
                     </div>
                   </div>
@@ -100,7 +100,7 @@ export default function ProfilePage() {
                   <User className="w-10 h-10 text-[#666666] mx-auto" strokeWidth={1.3} />
                   <h2 className="mt-4 font-editorial text-2xl">Not signed in</h2>
                   <p className="mt-1.5 text-[13.5px] text-[#666666] max-w-sm mx-auto">
-                    Sign in or create a demo account to personalize your profile. Orders placed in demo checkout remain visible under Order History.
+                    Sign in or create an account to personalize your profile. Orders placed at checkout remain visible under Order History.
                   </p>
                   <div className="mt-6 flex justify-center gap-3">
                     <button
@@ -155,7 +155,7 @@ export default function ProfilePage() {
           <div className="space-y-4">
             {orders.length === 0 ? (
               <div className="bg-white border border-[#E5E5E5] p-12 text-center">
-                <p className="font-editorial text-2xl">No demo orders yet</p>
+                <p className="font-editorial text-2xl">No orders yet</p>
                 <Link to="/shop" className="mt-4 inline-block bg-black text-white px-6 py-3 text-[12px] font-semibold uppercase tracking-widest">
                   Shop Frames
                 </Link>

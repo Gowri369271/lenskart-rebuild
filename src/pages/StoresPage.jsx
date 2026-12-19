@@ -133,7 +133,7 @@ export default function StoresPage() {
     };
     setBookings((prev) => [record, ...prev]);
     setBookingStore(null);
-    showToast(`Eye test booked for ${bookingDate} at ${bookingSlot} (Demo)`);
+    showToast(`Eye test booked for ${bookingDate} at ${bookingSlot}`);
   };
 
   const toggleHomeFrame = (id) => {
@@ -166,7 +166,7 @@ export default function StoresPage() {
     };
     setBookings((prev) => [record, ...prev]);
     setHomeConfirmed(record);
-    showToast('Try @ Home visit scheduled (Demo)');
+    showToast('Try @ Home visit scheduled');
   };
 
   const switchTab = (tab) => {
@@ -192,7 +192,7 @@ export default function StoresPage() {
         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent" />
         <div className="relative z-10 mx-auto max-w-[1440px] h-full px-4 sm:px-6 lg:px-10 pb-8 flex flex-col justify-end text-white">
           <p className="text-[10.5px] font-semibold uppercase tracking-[0.22em] text-white/75">
-            2500+ Locations Across India (Demo Locator)
+            2500+ Locations Across India
           </p>
           <div className="mt-2 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
             <h1 className="font-editorial text-4xl sm:text-5xl leading-none">
@@ -415,7 +415,7 @@ export default function StoresPage() {
                   cityView={cityView}
                 />
                 <p className="mt-2.5 text-[11.5px] text-[#757575]">
-                  Click any marker pin or store card to inspect hours, copy address, open Google Maps directions, or schedule a demo eye test.
+                  Click any marker pin or store card to inspect hours, copy address, open Google Maps directions, or schedule an eye test.
                 </p>
               </div>
             </div>
@@ -426,7 +426,7 @@ export default function StoresPage() {
             <div className="lg:col-span-7 space-y-6">
               <div>
                 <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-[#666666]">
-                  Home Styling Demo
+                  Home Styling Service
                 </p>
                 <h2 className="mt-1 font-editorial text-3xl text-[#111111]">
                   Pick up to 5 frames to try at home
@@ -470,7 +470,7 @@ export default function StoresPage() {
               {homeConfirmed ? (
                 <div className="border border-black bg-[#FBF9F7] p-7 text-center">
                   <CheckCircle2 className="w-10 h-10 text-emerald-600 mx-auto" />
-                  <h3 className="mt-3 font-editorial text-2xl">Try @ Home Scheduled (Demo)</h3>
+                  <h3 className="mt-3 font-editorial text-2xl">Try @ Home Scheduled</h3>
                   <p className="mt-1.5 text-[13px] text-[#666666]">
                     Booking ID: <strong className="text-black">{homeConfirmed.id}</strong>
                   </p>
@@ -553,7 +553,7 @@ export default function StoresPage() {
                     type="submit"
                     className="w-full bg-black text-white py-3.5 text-[12px] font-semibold uppercase tracking-[0.12em] hover:bg-neutral-800"
                   >
-                    Confirm Demo Visit ({homeFrames.length} frames)
+                    Confirm Visit ({homeFrames.length} frames)
                   </button>
                 </form>
               )}
@@ -564,7 +564,7 @@ export default function StoresPage() {
         {/* Saved Demo Appointments */}
         {bookings.length > 0 && (
           <section className="pt-10 border-t border-[#E5E5E5]">
-            <h2 className="font-editorial text-2xl mb-4">Your Scheduled Appointments (Demo)</h2>
+            <h2 className="font-editorial text-2xl mb-4">Your Scheduled Appointments</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
               {bookings.map((b) => (
                 <div key={b.id} className="border border-[#E5E5E5] bg-[#FBF9F7] p-5">
@@ -589,7 +589,7 @@ export default function StoresPage() {
           <h2 className="font-editorial text-3xl mb-6">In-Store Services</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {[
-              { icon: Eye, title: 'Free Eye Test', desc: '12-step computerized optometry consultation (demo booking above).' },
+              { icon: Eye, title: 'Free Eye Test', desc: '12-step computerized optometry consultation booked online.' },
               { icon: Home, title: 'Try @ Home', desc: 'Curated box of up to 5 trial frames brought to your doorstep.' },
               { icon: Wrench, title: 'Repair & Fixes', desc: 'Nose-pad swaps, screw tightening, and ultrasonic frame clean.' },
               { icon: Sparkles, title: 'Lens Upgrades', desc: 'Upgrade power, index & coatings anytime inside LensLab.', link: '/lenslab' },
@@ -619,7 +619,7 @@ export default function StoresPage() {
             <div className="flex items-start justify-between gap-4">
               <div>
                 <p className="text-[10.5px] font-semibold uppercase tracking-[0.14em] text-[#666666]">
-                  Demo Appointment
+                  Store Appointment
                 </p>
                 <h3 className="mt-1 font-editorial text-2xl">Book Free Eye Test</h3>
                 <p className="mt-0.5 text-[12.5px] text-[#666666]">{bookingStore.name}, {bookingStore.city}</p>

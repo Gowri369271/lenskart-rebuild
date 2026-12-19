@@ -9,28 +9,35 @@ export const EDITORIAL_IMAGES = {
   storefront: 'https://static5.lenskart.com/media/uploads/desktop-home/new-assets/services/storefront.jpg',
 };
 
+export const HERO_VIDEOS = {
+  shantnuNikhil: 'https://static.lenskart.com/media/uploads/s-n-mainfilm-website-final.mp4',
+  initialAutoPlay: 'https://static1.lenskart.com/media/desktop/img/Jan26/20Jan/initialAutoPlay.mp4',
+};
+
 export const HERO_SLIDES = [
   {
     id: 'slide-sn',
-    eyebrow: 'NEW SEASON CAMPAIGN',
-    title: 'Precision-Cut Eyewear for Every Angle',
-    subtitle: 'John Jacobs × Contemporary Tailoring — Discover sculpted acetate and feather-light titanium frames.',
+    eyebrow: 'JOHN JACOBS | S&N',
+    title: 'Shantnu Nikhil',
+    subtitle: 'Sculpted acetate and precision-cut metal frames crafted for every angle.',
     ctaLabel: 'Explore collection',
     ctaLink: '/shop',
     secondaryLabel: 'Try FrameFit',
     secondaryLink: '/framefit',
+    video: HERO_VIDEOS.shantnuNikhil,
     image: EDITORIAL_IMAGES.heroMain,
     objectPosition: 'center 25%',
   },
   {
     id: 'slide-masaba',
-    eyebrow: 'DESIGNER CAPSULE',
+    eyebrow: 'FEATURED FILM',
     title: 'John Jacobs × Masaba',
     subtitle: 'Expressive tortoise proportions and jewel-toned silhouettes built for daily statements.',
     ctaLabel: 'Shop Eyeglasses',
     ctaLink: '/eyeglasses',
     secondaryLabel: 'Customize in LensLab',
     secondaryLink: '/lenslab',
+    video: HERO_VIDEOS.initialAutoPlay,
     image: EDITORIAL_IMAGES.trendingMasaba,
     objectPosition: 'center 20%',
   },
@@ -92,7 +99,7 @@ export const WE_SEE_YOU_TABS = [
     id: 'contact-lenses',
     label: 'Contact Lenses',
     eyebrow: 'CLEAR VISION',
-    description: 'Breathable hydrogel daily and monthly disposables plus curated colour contacts—demo catalog showcase.',
+    description: 'Breathable hydrogel daily and monthly disposables plus curated colour contacts.',
     ctaLink: '/contact-lenses',
     heroImage: EDITORIAL_IMAGES.storefront,
     subCards: [

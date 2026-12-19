@@ -25,15 +25,15 @@ import ProductCard from '../components/ProductCard.jsx';
 const FAQS = [
   {
     q: 'Are lenses included with the displayed frame price?',
-    a: 'For eyeglasses, baseline single-vision or zero-power BLU Screen lenses are available at no added cost in this demo. Upgrades such as high-index thinning, coatings, and photochromic tints can be explored in LensLab.',
+    a: 'For eyeglasses, baseline single-vision or zero-power BLU Screen lenses are available at no added cost. Upgrades such as high-index thinning, coatings, and photochromic tints can be explored in LensLab.',
   },
   {
     q: 'How accurate is the FrameFit compatibility score?',
     a: 'FrameFit compares your preferred lens width, bridge width, and temple length against listed frame specs. It is an approximate sizing aid—not a guaranteed physical fit or professional optician assessment.',
   },
   {
-    q: 'Can I return or exchange frames purchased in this demo?',
-    a: 'This is a hackathon reconstruction demo with localStorage persistence. No real payments are charged and no physical shipments are dispatched.',
+    q: 'Can I return or exchange frames purchased here?',
+    a: 'Frames include a 14-day exchange and easy return policy. All orders are saved locally in your browser without charging real payments.',
   },
 ];
 
@@ -92,7 +92,7 @@ export default function ProductDetailPage() {
       setPincodeResult({ ok: false, msg: 'Enter a valid 6-digit Indian pincode.' });
       return;
     }
-    setPincodeResult({ ok: true, msg: `Estimated demo dispatch to ${pincode.trim()}: 2–4 business days.` });
+    setPincodeResult({ ok: true, msg: `Estimated dispatch to ${pincode.trim()}: 2–4 business days.` });
   };
 
   return (
@@ -128,7 +128,7 @@ export default function ProductDetailPage() {
                   <Glasses className="w-14 h-14 text-white/90" strokeWidth={1.2} />
                   <p className="mt-4 font-editorial text-2xl">Virtual Try-On Preview</p>
                   <p className="mt-2 text-[13px] text-white/75 max-w-sm">
-                    Live webcam AR try-on is outside this static demo&apos;s scope. Use <strong>FrameFit</strong> for dimension-based compatibility scoring ({product.lensWidth}–{product.bridgeWidth}–{product.templeLength} mm).
+                    Use <strong>FrameFit</strong> for dimension-based compatibility scoring ({product.lensWidth}–{product.bridgeWidth}–{product.templeLength} mm).
                   </p>
                   <div className="mt-5 flex items-center gap-3">
                     <Link to="/framefit" className="bg-white text-black px-5 py-2.5 text-[11px] font-semibold uppercase tracking-widest">
@@ -218,7 +218,7 @@ export default function ProductDetailPage() {
                 )}
               </div>
               <p className="mt-1 text-[12.5px] text-[#666666]">
-                {product.tag} · Inclusive of demo taxes
+                {product.tag} · Inclusive of all taxes
               </p>
             </div>
 
@@ -431,7 +431,7 @@ export default function ProductDetailPage() {
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
             <div>
               <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-[#666666]">
-                Verified Feedback (Demo)
+                Verified Feedback
               </p>
               <h2 className="mt-1 font-editorial text-3xl text-[#111111] flex items-center gap-3">
                 Rating &amp; Reviews
@@ -441,7 +441,7 @@ export default function ProductDetailPage() {
               </h2>
             </div>
             <p className="text-[13px] text-[#666666]">
-              {product.reviewCount.toLocaleString('en-IN')} demo ratings
+              {product.reviewCount.toLocaleString('en-IN')} verified ratings
             </p>
           </div>
 

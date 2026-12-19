@@ -53,7 +53,7 @@ export default function LensLabPage() {
           </p>
           <div className="mt-5 inline-flex items-center gap-2 border border-white/25 px-3.5 py-2 text-[11.5px] text-white/80">
             <Info className="w-3.5 h-3.5 shrink-0" />
-            <span>Illustrative demonstration pricing. Always confirm lens compatibility with an optometrist.</span>
+            <span>Illustrative pricing. Always confirm lens compatibility with an optometrist.</span>
           </div>
         </div>
       </section>

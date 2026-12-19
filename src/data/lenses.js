@@ -28,8 +28,8 @@ export const POWER_TYPES = [
   {
     id: 'frame-only',
     title: 'Frame Only',
-    badge: 'Demo lenses',
-    description: 'Order the frame with clear non-optical demo lenses to fit locally later.',
+    badge: 'Clear lenses',
+    description: 'Order the frame with clear non-prescription lenses to fit locally later.',
     baseFee: 0,
     needsRx: false,
     skipCustomization: true,

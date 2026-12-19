@@ -16,7 +16,7 @@ import { formatINR } from '../data/products.js';
 import ProductImage from '../components/ProductImage.jsx';
 
 const COUPONS = {
-  LENS10: { label: '10% off demo coupon', calc: (sub) => Math.round(sub * 0.1) },
+  LENS10: { label: '10% off coupon', calc: (sub) => Math.round(sub * 0.1) },
   FIRST500: { label: '₹500 off orders above ₹2,000', calc: (sub) => (sub >= 2000 ? 500 : 0) },
 };
 
@@ -43,7 +43,7 @@ export default function CartPage() {
   const [shippingName, setShippingName] = useState(user ? `${user.firstName} ${user.lastName}` : '');
   const [shippingPhone, setShippingPhone] = useState(user?.mobile || '');
   const [shippingAddress, setShippingAddress] = useState('');
-  const [paymentMethod, setPaymentMethod] = useState('Demo UPI');
+  const [paymentMethod, setPaymentMethod] = useState('UPI');
   const [checkoutError, setCheckoutError] = useState('');
 
   useEffect(() => {
@@ -98,7 +98,7 @@ export default function CartPage() {
         <div className="mx-auto max-w-xl bg-white border border-[#E5E5E5] p-8 sm:p-10 text-center shadow-sm">
           <CheckCircle2 className="w-12 h-12 text-emerald-600 mx-auto" strokeWidth={1.6} />
           <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#666666]">
-            Demo Order Confirmed
+            Order Confirmed
           </p>
           <h1 className="mt-1 font-editorial text-3xl text-[#111111]">Thank you for ordering</h1>
           <p className="mt-2 text-[14px] text-[#666666]">
@@ -108,7 +108,7 @@ export default function CartPage() {
             Total recorded: <strong>{formatINR(orderDone.total)}</strong> via {orderDone.paymentMethod}
           </p>
           <div className="mt-5 bg-[#EEF4FF] p-3 text-[12px] text-[#1E3A5F]">
-            Saved to your local demo Order History. No payment was processed.
+            Saved to your Order History. No real payment was processed.
           </div>
           <div className="mt-7 flex flex-wrap justify-center gap-3">
             <Link
@@ -138,7 +138,7 @@ export default function CartPage() {
             Cart <span className="font-sans text-[15px] text-[#666666] font-normal">({cartCount} items)</span>
           </h1>
           <span className="inline-flex items-center gap-1.5 text-[12px] font-medium text-[#000042]">
-            <ShieldCheck className="w-4 h-4" /> 100% safe demo checkout
+            <ShieldCheck className="w-4 h-4" /> 100% safe checkout
           </span>
         </div>
       </div>
@@ -165,7 +165,7 @@ export default function CartPage() {
               <div className="mt-10 w-full max-w-md bg-white border border-[#E5E5E5] p-6 shadow-sm text-left flex items-center justify-between gap-4">
                 <div>
                   <p className="text-[14px] font-semibold text-[#111111]">Login to view order history</p>
-                  <p className="text-[12px] text-[#666666]">Demo sign-in stored locally in your browser.</p>
+                  <p className="text-[12px] text-[#666666]">Sign in to sync your orders and saved frames.</p>
                 </div>
                 <button
                   type="button"
@@ -279,7 +279,7 @@ export default function CartPage() {
                   onSubmit={handleCheckoutSubmit}
                   className="bg-white border border-black p-6 space-y-4 animate-fade-in"
                 >
-                  <h2 className="font-editorial text-2xl text-[#111111]">Demo Checkout Details</h2>
+                  <h2 className="font-editorial text-2xl text-[#111111]">Checkout Details</h2>
                   <div className="flex items-start gap-2 bg-[#EEF4FF] p-3 text-[12px] text-[#1E3A5F]">
                     <Info className="w-4 h-4 shrink-0 mt-0.5" />
                     <span>No real charge occurs. Submitting records a sample order inside your browser&apos;s localStorage.</span>
@@ -336,7 +336,7 @@ export default function CartPage() {
                       Simulated Payment Method
                     </p>
                     <div className="grid grid-cols-3 gap-2">
-                      {['Demo UPI', 'Demo Card', 'Cash on Delivery'].map((pm) => (
+                      {['UPI', 'Card', 'Cash on Delivery'].map((pm) => (
                         <button
                           key={pm}
                           type="button"
@@ -355,7 +355,7 @@ export default function CartPage() {
                     type="submit"
                     className="w-full bg-black text-white py-3.5 text-[12.5px] font-semibold uppercase tracking-[0.12em] hover:bg-neutral-800"
                   >
-                    Place Demo Order — {formatINR(totalAmount)}
+                    Place Order — {formatINR(totalAmount)}
                   </button>
                 </form>
               )}

@@ -123,7 +123,7 @@ export default function LensLabDrawer() {
         <div className="flex-1 overflow-y-auto px-6 py-5 space-y-5">
           <div className="flex items-start gap-2 bg-[#EEF4FF] border border-blue-100 p-3 text-[11.5px] text-[#1E3A5F]">
             <Info className="w-4 h-4 shrink-0 mt-0.5" />
-            <span>Illustrative demonstration pricing. Confirm optical lens compatibility with an eye-care specialist.</span>
+            <span>Illustrative pricing. Confirm optical lens compatibility with an eye-care specialist.</span>
           </div>
 
           {step === 1 && (
@@ -266,7 +266,7 @@ export default function LensLabDrawer() {
               {breakdown.powerType.needsRx && (
                 <div className="border border-[#E5E5E5] p-4">
                   <p className="text-[12px] font-semibold uppercase tracking-[0.1em] text-[#666666] mb-3">
-                    Optional Demo Prescription (Illustrative)
+                    Optional Prescription Details
                   </p>
                   <div className="grid grid-cols-3 gap-3">
                     {[

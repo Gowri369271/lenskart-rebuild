@@ -163,7 +163,7 @@ export default function CartDrawer() {
               <span className="font-semibold text-[16px] text-[#111111]">{formatINR(cartSubtotal)}</span>
             </div>
             <p className="text-[11px] text-[#666666]">
-              Free shipping on demo orders. Apply promo codes in the full cart view.
+              Free shipping on all orders. Apply promo codes in the full cart view.
             </p>
             <div className="grid grid-cols-1 gap-2 pt-1">
               <button

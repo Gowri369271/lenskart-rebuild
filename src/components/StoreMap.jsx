@@ -138,7 +138,7 @@ export default function StoreMap({
     <div className={`relative w-full border border-[#E5E5E5] bg-[#F5F5F5] overflow-hidden ${heightClass}`}>
       <div ref={containerRef} className="h-full w-full z-10" />
       <div className="pointer-events-none absolute top-3 left-3 z-20 bg-white/95 backdrop-blur-sm border border-[#E5E5E5] px-3 py-1.5 text-[11px] font-medium text-[#111111] shadow-sm">
-        Showing <strong>{stores.length}</strong> demo store{stores.length === 1 ? '' : 's'}
+        Showing <strong>{stores.length}</strong> store{stores.length === 1 ? '' : 's'}
       </div>
     </div>
   );

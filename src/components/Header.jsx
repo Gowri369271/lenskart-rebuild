@@ -368,16 +368,10 @@ export default function Header() {
             </button>
 
             <Link to="/" aria-label="Home" className="shrink-0 flex items-center gap-2">
-              <BrandMark className="w-11 h-7" />
-              <span
-                className={`hidden xl:inline-block text-[9px] font-semibold uppercase tracking-[0.16em] px-1.5 py-0.5 border ${
-                  isTransparent
-                    ? 'border-white/35 text-white/85'
-                    : 'border-[#DCDCDC] text-[#666666]'
-                }`}
-              >
-                Demo
-              </span>
+              <BrandMark
+                variant={isTransparent ? 'white' : 'dark'}
+                className="h-7 sm:h-8 w-auto"
+              />
             </Link>
 
             <nav aria-label="Main" className="hidden lg:flex items-center gap-5 xl:gap-6">
@@ -491,7 +485,7 @@ export default function Header() {
                 <div className="animate-fade-in absolute right-0 top-11 w-60 bg-white text-[#111111] border border-[#E5E5E5] shadow-[0_14px_38px_rgba(0,0,0,0.12)] z-50">
                   {user ? (
                     <div className="p-4">
-                      <p className="text-[11px] uppercase tracking-wider text-[#666666]">Signed in (Demo)</p>
+                      <p className="text-[11px] uppercase tracking-wider text-[#666666]">Signed in</p>
                       <p className="mt-0.5 text-[14px] font-semibold truncate">
                         {user.firstName} {user.lastName}
                       </p>
@@ -534,7 +528,7 @@ export default function Header() {
                     <div className="p-4">
                       <p className="text-[13px] font-medium text-[#111111]">Welcome</p>
                       <p className="mt-0.5 text-[12px] text-[#666666]">
-                        Demo auth with localStorage persistence.
+                        Access your orders, wishlist &amp; FrameFit profile.
                       </p>
                       <button
                         type="button"
@@ -619,7 +613,7 @@ export default function Header() {
           />
           <div className="relative w-[84%] max-w-[340px] bg-white h-full flex flex-col shadow-2xl">
             <div className="flex items-center justify-between px-5 h-[68px] border-b border-[#E5E5E5]">
-              <BrandMark wordmark />
+              <BrandMark variant="dark" wordmark className="h-6 w-auto" />
               <button
                 type="button"
                 onClick={() => setMobileOpen(false)}
@@ -699,7 +693,7 @@ export default function Header() {
                 </button>
               )}
               <p className="mt-2.5 text-center text-[10px] text-[#666666]">
-                Hackathon reconstruction demo · LocalStorage state
+                Do More. Be More.
               </p>
             </div>
           </div>

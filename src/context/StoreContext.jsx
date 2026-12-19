@@ -41,7 +41,7 @@ const SEEDED_ORDER = [
     id: 'ORD-LK-2026-1042',
     date: '2026-11-24T10:30:00.000Z',
     status: 'Delivered',
-    paymentMethod: 'Demo UPI',
+    paymentMethod: 'UPI',
     subtotal: 1900,
     discount: 190,
     shipping: 0,
@@ -77,10 +77,10 @@ export function StoreProvider({ children }) {
   const [users, setUsers] = useState(() =>
     readStorage(STORAGE_KEYS.users, [
       {
-        id: 'demo-user-1',
+        id: 'user-1',
         firstName: 'Ananya',
         lastName: 'Rao',
-        email: 'demo@lenskart-clone.dev',
+        email: 'member@lenskart.in',
         mobile: '9876543210',
         password: 'password123',
         whatsappUpdates: true,
@@ -245,20 +245,20 @@ export function StoreProvider({ children }) {
         (u) => u.email.toLowerCase() === normalized || u.mobile === identifier.trim()
       );
       if (match && password && match.password !== password) {
-        return { ok: false, error: 'Incorrect demo password. Try "password123" for demo@lenskart-clone.dev.' };
+        return { ok: false, error: 'Incorrect password. Try "password123" for member@lenskart.in.' };
       }
       const signedIn = match || {
-        id: `demo-${Date.now()}`,
+        id: `user-${Date.now()}`,
         firstName: identifier.includes('@') ? identifier.split('@')[0] : 'Guest',
         lastName: 'Member',
-        email: identifier.includes('@') ? identifier : `${identifier}@demo.local`,
+        email: identifier.includes('@') ? identifier : `${identifier}@lenskart.in`,
         mobile: identifier.includes('@') ? '9000000000' : identifier,
         whatsappUpdates: true,
         joinedAt: new Date().toISOString().slice(0, 10),
       };
       setUser(signedIn);
       setIsAuthOpen(false);
-      showToast(`Signed in as ${signedIn.firstName} (Demo)`);
+      showToast(`Signed in as ${signedIn.firstName}`);
       return { ok: true, user: signedIn };
     },
     [users, showToast]
@@ -268,10 +268,10 @@ export function StoreProvider({ children }) {
     ({ firstName, lastName, mobile, email, password, whatsappUpdates }) => {
       const exists = users.find((u) => u.email.toLowerCase() === email.trim().toLowerCase());
       if (exists) {
-        return { ok: false, error: 'An account with this email already exists in demo storage.' };
+        return { ok: false, error: 'An account with this email already exists.' };
       }
       const newUser = {
-        id: `demo-${Date.now()}`,
+        id: `user-${Date.now()}`,
         firstName: firstName.trim(),
         lastName: lastName.trim(),
         mobile: mobile.trim(),
@@ -283,7 +283,7 @@ export function StoreProvider({ children }) {
       setUsers((prev) => [newUser, ...prev]);
       setUser(newUser);
       setIsAuthOpen(false);
-      showToast(`Welcome, ${newUser.firstName}! (Demo account created)`);
+      showToast(`Welcome, ${newUser.firstName}! Account created`);
       return { ok: true, user: newUser };
     },
     [users, showToast]
@@ -301,7 +301,7 @@ export function StoreProvider({ children }) {
       const newOrder = {
         id: `ORD-LK-2026-${Math.floor(1000 + Math.random() * 9000)}`,
         date: new Date().toISOString(),
-        status: 'Confirmed (Demo)',
+        status: 'Confirmed',
         paymentMethod,
         subtotal,
         discount: discountAmount,
@@ -312,7 +312,7 @@ export function StoreProvider({ children }) {
       };
       setOrders((prev) => [newOrder, ...prev]);
       setCart([]);
-      showToast(`Demo order ${newOrder.id} placed`);
+      showToast(`Order ${newOrder.id} placed`);
       return newOrder;
     },
     [cart, showToast]

@@ -37,17 +37,17 @@ const COLUMNS = [
   {
     heading: 'Company',
     links: [
-      { label: 'About This Demo', to: '/stores' },
+      { label: 'Stores & Try @ Home', to: '/stores' },
       { label: 'In-Store Services', to: '/stores' },
       { label: 'Material Stories', to: '/#materials' },
       { label: 'House of Brands', to: '/#brands' },
     ],
   },
   {
-    heading: 'Legal & Notes',
+    heading: 'Legal',
     links: [
-      { label: 'Demo Auth Notice', to: '/profile' },
-      { label: 'Illustrative Pricing', to: '/lenslab' },
+      { label: 'Privacy Policy', to: '/profile' },
+      { label: 'Pricing Information', to: '/lenslab' },
       { label: 'Sizing Disclaimer', to: '/framefit' },
     ],
   },
@@ -55,8 +55,9 @@ const COLUMNS = [
 
 export default function Footer() {
   return (
-    <footer className="bg-black text-white">
+    <footer className="bg-black text-white overflow-hidden">
       <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12 pt-16 pb-10">
+        {/* Navigation Columns */}
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-10 pb-14 border-b border-white/15">
           {COLUMNS.map((col) => (
             <div key={col.heading}>
@@ -78,12 +79,14 @@ export default function Footer() {
             </div>
           ))}
 
-          {/* Brand App Block */}
+          {/* Quick Tools Block */}
           <div className="col-span-2 sm:col-span-3 lg:col-span-1 flex flex-col justify-between">
             <div>
-              <p className="font-editorial text-xl">Do More. Be More.</p>
-              <p className="mt-2 text-[12px] text-white/60 leading-relaxed">
-                High-fidelity hackathon reconstruction showcasing FrameFit &amp; LensLab.
+              <h3 className="text-[11px] font-semibold uppercase tracking-[0.12em] text-white/50">
+                Download the app
+              </h3>
+              <p className="mt-3 text-[12.5px] text-white/70 leading-relaxed">
+                Explore precision eyewear matching with FrameFit &amp; custom optics in LensLab.
               </p>
               <div className="mt-4 flex flex-col gap-2">
                 <Link
@@ -103,28 +106,35 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="pt-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
-          <div className="flex flex-col sm:flex-row sm:items-center gap-4">
-            <BrandMark wordmark className="w-10 h-6" />
-            <p className="text-[11.5px] text-white/55">
-              Independent hackathon reconstruction for educational &amp; judging demonstration. Not an official Lenskart storefront.
+        {/* Signature Lenskart Footer Tagline */}
+        <div className="py-10 sm:py-14 border-b border-white/15 flex flex-col md:flex-row md:items-end justify-between gap-6">
+          <div>
+            <p className="font-editorial text-[46px] sm:text-[68px] lg:text-[92px] leading-[0.95] tracking-[-0.03em] text-white">
+              Do More. Be More.
             </p>
           </div>
-
-          <div className="flex items-center gap-4 text-white/70">
+          <div className="flex items-center gap-4 text-white/75 pb-1">
             <a href="#top" aria-label="Instagram" className="hover:text-white transition-colors">
-              <Instagram className="w-4 h-4" />
+              <Instagram className="w-5 h-5" />
             </a>
             <a href="#top" aria-label="YouTube" className="hover:text-white transition-colors">
-              <Youtube className="w-4 h-4" />
+              <Youtube className="w-5 h-5" />
             </a>
             <a href="#top" aria-label="Twitter" className="hover:text-white transition-colors">
-              <Twitter className="w-4 h-4" />
+              <Twitter className="w-5 h-5" />
             </a>
             <a href="#top" aria-label="Facebook" className="hover:text-white transition-colors">
-              <Facebook className="w-4 h-4" />
+              <Facebook className="w-5 h-5" />
             </a>
           </div>
+        </div>
+
+        {/* Bottom Copyright & Brand Mark */}
+        <div className="pt-7 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <BrandMark variant="white" wordmark className="h-6 w-auto" />
+          <p className="text-[11.5px] text-white/55">
+            &copy; {new Date().getFullYear()} Lenskart. All rights reserved.
+          </p>
         </div>
       </div>
     </footer>

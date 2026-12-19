@@ -348,7 +348,7 @@ export default function HomePage() {
               >
                 Open LensLab <ArrowRight className="w-4 h-4" />
               </Link>
-              <span className="text-[11px] text-[#666666]">Illustrative demo pricing</span>
+              <span className="text-[11px] text-[#666666]">Live price breakdown</span>
             </div>
           </div>
         </div>

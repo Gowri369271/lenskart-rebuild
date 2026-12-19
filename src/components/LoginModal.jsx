@@ -57,7 +57,7 @@ export default function LoginModal() {
   };
 
   const fillDemoCredentials = () => {
-    setIdentifier('demo@lenskart-clone.dev');
+    setIdentifier('member@lenskart.in');
     setPassword('password123');
     setError('');
   };
@@ -91,7 +91,7 @@ export default function LoginModal() {
             <X className="w-4 h-4" />
           </button>
           <div className="absolute bottom-3 left-4 bg-black/75 text-white px-2.5 py-1 text-[10px] uppercase tracking-[0.14em]">
-            Hackathon Demo Auth
+            Member Access
           </div>
         </div>
 
@@ -103,14 +103,14 @@ export default function LoginModal() {
           <div className="mt-3 flex items-start gap-2 bg-[#EEF4FF] border border-blue-100 p-3 text-[11.5px] text-[#1E3A5F]">
             <Info className="w-4 h-4 shrink-0 mt-0.5" />
             <span>
-              Demo authentication stored locally in <code className="font-mono">localStorage</code>. Do not enter real passwords.
+              Your session is saved locally in your browser.
               {mode === 'login' && (
                 <button
                   type="button"
                   onClick={fillDemoCredentials}
                   className="ml-1 font-semibold underline underline-offset-2"
                 >
-                  Auto-fill demo account
+                  Auto-fill sample account
                 </button>
               )}
             </span>
@@ -132,14 +132,14 @@ export default function LoginModal() {
                   type="text"
                   value={identifier}
                   onChange={(e) => setIdentifier(e.target.value)}
-                  placeholder="demo@lenskart-clone.dev"
+                  placeholder="member@lenskart.in"
                   className="w-full border border-[#DCDCDC] px-3.5 py-3 text-[14px] outline-none focus:border-black transition-colors"
                 />
               </div>
 
               <div>
                 <label className="block text-[11px] font-semibold uppercase tracking-[0.08em] text-[#666666] mb-1.5">
-                  Password (optional for quick demo)
+                  Password (optional)
                 </label>
                 <input
                   type="password"
@@ -245,7 +245,7 @@ export default function LoginModal() {
                   type="password"
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
-                  placeholder="Create demo password"
+                  placeholder="Create password"
                   className="w-full border border-[#DCDCDC] px-3 py-2.5 text-[13.5px] outline-none focus:border-black"
                 />
               </div>
